@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .zcode/
 .mimosa/
+*.html
+!*.github/*
+maxroll.txt
