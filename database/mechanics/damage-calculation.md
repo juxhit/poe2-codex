@@ -34,6 +34,17 @@
 - Applied after the increased/more step; defender "reduced Critical Damage Bonus" applies here.
 - Crit chance capped at 100% — excess wasted unless consumed (Amazon's excess-chance-to-hit conversion, Oracle's Forced Outcome).
 
+## Crit overhaul (1.0.0 patch notes, 2026-12-07)
+
+Goal per GGG: **prevent easily reachable 100% crit**.
+
+- **Increased Critical Hit Chance removed** (or replaced) from the Passive Skill Tree (few exceptions), Corrupted Implicits, and **Jewels** — crit chance can no longer roll on Jewels.
+- **Flat weapon crit → local increased**: Critical Hit Chance modifiers on Martial Weapons now grant local %increased crit chance for that weapon (T1: 57–66% increased, previously +4.41–5% flat).
+- **Critical Weakness**: now **+1% total** Critical Hit Chance (was +1% base, unaffected by increased-crit on the hit); duration **8s** (was 4s); max **10 stacks** (was 20).
+- **Supercritical** support: 75% increased Critical Damage Bonus (was 100%).
+- **Oracle — Forced Outcome**: Inevitable Critical Hits now cause **50% less** Critical Damage Bonus per failed crit roll (was 30%).
+- **Inevitable Critical I/II** support gems: no longer obtainable.
+
 ## Penetration vs Resistance reduction
 
 - **GGG official:** *"Curse + Exposure can bring an enemy's resistances below 0%. Penetration cannot affect an enemy that has 0 or lower resistances."*

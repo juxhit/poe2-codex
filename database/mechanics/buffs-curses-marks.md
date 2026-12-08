@@ -48,6 +48,15 @@
 | Gloom | +25% Extra Chaos + corpse explosions (halved) |
 | Divine | Cannot be Damaged (god mode) |
 
+## Debuff changes (1.0.0 patch notes, 2026-12-07)
+
+- **Critical Weakness**: +1% **total** Critical Hit Chance (was +1% base), duration **8s** (was 4s), max **10 stacks** (was 20).
+- **Poison** base duration now **3 seconds** (was 2); Chance to Poison no longer granted by tree/Corrupted Implicits/Jewels.
+- **Withered**: now **+5% increased Damage over Time taken** per stack (was +5% increased Chaos Damage taken), max **10 stacks**.
+- **Impale**: easier to inflict, new tree scaling; default max stacks **20** (was 60); extracting Impale from a Poisoned target triggers a 1.5 m Secondary Physical explosion; hits that can inflict Impale can no longer extract it.
+- **Armour Break / Fully Broken Armour** base duration **15s** (was 12); Fully Broken Armour 25% increased Physical Damage taken (was 20%); Riven Armour adds another 25% (was 20%).
+- **Corrupted Blood** reworked: accumulates up to half max Life; Life loss while it is stored is doubled by removing it.
+
 ## Rare monster modifiers (dangerous ones)
 
 Rares carry **2–4 affixes**; more affixes = more power and rewards. PoE1 names (Mana Siphoner, Arcane Buffer) don't exist as such — full list: [poe2db — Monster Modifiers](https://poe2db.tw/us/Monster_Modifiers). Highlights:

@@ -1,4 +1,6 @@
-# Campaign Optimal Route (Acts 1–4 + Interludes)
+# Campaign Optimal Route (Acts 1–4; Interludes removed in 1.0)
+
+> **1.0.0 patch notes (2026-12-07):** the **Interludes have been removed** — their content was moved elsewhere in the game, replaced by Acts 5–6. EA characters who were in an Interlude were returned to **Kingsmarch**. Disabled quests: *Recruiting the Ezomytes, Recruiting the Maraketh, Recruiting the Vaal, Clearing the Way, Howling Winds, Siege of Oriath*. Quest QoL: **Una** can now be summoned directly to **Grim Tangle** (no Clearfell return); Act 1 **Finding the Forge** now starts via **Renly** after healing the Hooded One in Clearfell.
 
 > Source: [Maxroll Campaign Guide](https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide). Quest rewards: [campaign-quests.md](campaign-quests.md). Tips: [leveling.md](leveling.md)
 
@@ -41,7 +43,7 @@ Vendors: Renly (weapons/armor), Una (caster + disenchant), Finn (gold/gambling),
 3. Halls of the Dead (**3 Tattoos PERMANENT**; **Yama: +2 points**).
 4. Arastas (Torvian) → The Excavation (Benedictus) → Ngakanu → Heart of the Tribe (**Tavakai** act boss).
 
-## Interludes (removed when Acts 5–6 ship at 1.0)
+## Interludes (**REMOVED in 1.0** — content moved; route kept for archive)
 
 **I1 Curse of Holten** (town: The Refuge): Scorched Farmlands → Stones of Serle → Blackwood → Holten (Ferryman sells Greater Runes) → Wolvenhold (**Oswin: +2 points**) → Holten Estate (pull Elswyth solo).
 
@@ -49,7 +51,7 @@ Vendors: Renly (weapons/armor), Una (caster + disenchant), Finn (gold/gambling),
 
 **I3 Doryani's Contingency** (town: The Glade): Ashen Forest → Kriar Village (**Lythara: +40 Spirit**) → Glacial Tarn → Howling Caves (**Yeti: +2 points**) → Kriar Peaks (**Elder Madox: free unique**) → Etched Ravine → Cuachic Vault.
 
-**Finish:** return Kingsmarch → Hooded One "Siege of Oriath" (**+2 points**) → Oriath → **endgame/Atlas**.
+**Finish:** return Kingsmarch → Hooded One "Siege of Oriath" (**+2 points**) → Oriath → **endgame/Atlas**. *(In 1.0 the Siege of Oriath quest is disabled; proceed to endgame via Acts 5–6.)*
 
 ## Rules of thumb
 

@@ -21,6 +21,11 @@
 - **Arbiter of Ash**: resists Fire, vulnerable to Cold.
 - Omniphobia and Raven Trickster lost all-elemental resist.
 
+## 1.0.0 patch notes (2026-12-07)
+
+- Defeating a **League Pinnacle Boss** now grants **3 Atlas Passive Skill Points** (previously 6) for the corresponding tree; **Expedition unaffected**.
+- Players cannot respawn in Pinnacle Boss encounters (Head of the Serpent description clarified — text-only).
+
 ## Related
 
 - Loot tables: [bosses/index.md](../bosses/index.md)

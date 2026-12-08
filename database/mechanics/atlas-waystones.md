@@ -38,3 +38,12 @@
 - Tree expanded to **300+ nodes**; 30 new endgame map areas; every league mechanic has a **guided questline** to its pinnacle with guaranteed repeatable non-quest versions.
 - **Citadels** (Stone/Copper/Iron): require high-tier/4-modifier waystones; each houses an Act boss dropping a **Crisis Fragment**; three fragments open the **Burning Monolith** (Arbiter of Ash) — inside the Fortress since 0.5.0.
 - 1.0 (Dec 11 2026): Atlas tree condensed to ~70 multi-choice nodes, ~50 points by pinnacle — see [1.0/confirmed.md](../1.0/confirmed.md).
+
+## 1.0.0 patch notes (2026-12-07)
+
+- **Atlas tree fully recreated**: fewer but far more powerful nodes (some difficulty-raising nodes turned into optional multi-choice nodes); **75 points to fully allocate** — most players finish around the fortress Pinnacle kill.
+- Points for the Core Atlas Tree now come **only from icon-marked maps in the fortress or quest objectives** (more available than required, most optional); the previous fortress-map-completion-for-points mechanic was **removed**.
+- Defeating **League Pinnacle Bosses now grants 3 Atlas Passive Points** (previously 6); **Expedition is unaffected**.
+- The following Maps **fail on death** and cannot be re-attempted: Jade Isles, Sacred Reservoir, Abandoned Mansion, Sealed Vault, Hall of the Elders, Hall of the Matron.
+- **Waystone tooltips now display the Monster Level** of the target area.
+- Boss Fragments (Ancient/Faded/Weathered Crisis Fragments, Cradle/Spark of Origin) no longer affected by tablet quantity modifiers; Ancient Modifiers no longer spawn in Urban biomes.

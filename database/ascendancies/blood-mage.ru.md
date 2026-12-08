@@ -7,7 +7,18 @@
 - **Источник:** [poe2db.tw/us/Blood_Mage](https://poe2db.tw/us/Blood_Mage)
 - **Примечание:** Переработано к 1.0 (см. [1.0/confirmed.md](../1.0/confirmed.md)).
 
+## Переработка 1.0 (11 декабря 2026)
+
+Источники: [патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [заметки сообщества (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **НОВОЕ Blood Dominion** — даёт умение Dominate: проклинает область; убитые в ней враги поднимаются под вашим контролем.
+- **Crimson Power / Crimson Blade → умение Crimson Ray** — цепные кровяные жгуты в конусе, физический урон плюс Corrupted Blood.
+- **Gore Spike переработан в Blood Vessel** — накапливает похищенное здоровье (Leech) как Blood, затем выплёскивает его (точные числа — в патчноутах 1.0.0).
+- **Узел Gore Spike удалён** (эффект масштабирования от критов убран; см. Blood Vessel выше).
+
 ## Пассивные умения (16, 0.5.x)
+
+> Список узлов ниже — 0.5.x; там, где противоречит переработке 1.0, устарел.
 
 | Умение | Эффект |
 |---|---|

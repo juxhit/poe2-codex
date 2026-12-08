@@ -9,7 +9,7 @@
 
 - Gear → **Artificer's Shards** / quality currency; socketed gear → Artificer's Shards; Uniques have special salvage outcomes.
 
-## Reforging Bench
+## Reforging Bench → **Forgemaster's Workbench** (renamed in 1.0.0)
 
 - **3 items of the same base type → 1 new item** with rerolled mods (output ilvl = lowest input).
 - Also 3→1 for runes (tier upgrades), catalysts, flasks/charms.

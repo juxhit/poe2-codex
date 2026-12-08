@@ -14,8 +14,8 @@
 | Раздел | Файлов | Статус |
 |---|---|---|
 | [Обзор игры](game.md) | 1 | заполнено |
-| [Классы](classes/) | 9 | заполнено (8 играбельных + будущие) |
-| [Вознесения](ascendancies/) | 22 | заполнено (полные списки узлов, 0.5.x) |
+| [Классы](classes/) | 11 | заполнено (10 играбельных в 1.0 + будущие) |
+| [Вознесения](ascendancies/) | 26 | заполнено (полные списки узлов для классов 0.5.x; восхождения 1.0 — частично) |
 | [Механики](mechanics/index.md) | 21 | заполнено (бой, расчёт урона, баффы/проклятия, приспешники, эндгейм, лиги, испытания, торговля) |
 | [Крафт](crafting/index.md) | 14 | заполнено (все системы + тиры модов + 1.0) |
 | [Предметы](items/index.md) | 14 | заполнено (валюта, базы, уникальные предметы частично) |
@@ -39,7 +39,7 @@
 - **1.0/** — архив предрелизных фактов/слухов; после патча Dec 11, 2026 проверенные факты переносятся в основные разделы (чек-лист в [meta/changelog.md](meta/changelog.md)).
 - **Анкоры:** все файлы используют заголовки `##`/`###` — глубокие ссылки вида `skills/support-gems.md#system-rules` работают на GitHub/Obsidian.
 
-## Классы вкратце (0.5.x — 8 играбельных)
+## Классы вкратце (1.0 — 10 играбельных)
 
 | Класс | Характеристики | Вознесения |
 |---|---|---|
@@ -51,7 +51,9 @@
 | [Witch](classes/witch.md) | Int | Infernalist, Blood Mage, Lich (+ вариант Abyssal Lich) |
 | [Huntress](classes/huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](classes/druid.md) | Str/Int | Shaman, Oracle |
-| [Future](classes/future-classes.md) | — | Duelist + Shadow (1.0), Marauder, Templar (после 1.0) |
+| [Duelist](classes/duelist.ru.md) | Str/Dex | Knight, Weaponmaster |
+| [Shadow](classes/shadow.ru.md) | Dex/Int | Assassin, Stalker |
+| [Future](classes/future-classes.ru.md) | — | Marauder, Templar (после 1.0) |
 
 Цель эндгейма: **12 классов / 36 вознесений** через пост-релизный ритм лиг (~4 месяца).
 

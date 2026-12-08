@@ -1,6 +1,6 @@
 # Path of Exile 2 — 1.0 Full Release (CONFIRMED facts)
 
-> Compiled 2026-11-17 · updated 2026-11-28. All items verified against official GGG announcements or multiple independent press sources. Rumors/leaks live in [rumors.md](rumors.md).
+> Compiled 2026-11-17 · updated 2026-12-08. All items verified against official GGG announcements or multiple independent press sources. Rumors/leaks live in [rumors.md](rumors.md).
 
 ## Pre-launch showcases (November 2026)
 
@@ -87,3 +87,32 @@ Details: [classes/future-classes.md](../classes/future-classes.md).
 1. **Master-at-Arms day-one status:** GGG Steam post vs GGG press text disagree.
 2. **Shadow's second ascendancy:** Infiltrator (Mobalytics + AccountShark) vs Saboteur (Maxroll).
 3. **Rare encounter count:** "70+ rare encounters" (press) vs "20+ champion-tier" (Maxroll) — likely both true at different tiers.
+
+## Patch notes 1.0.0 verification (2026-12-07)
+
+Published Dec 7, 2026 — [forum 4023062](https://www.pathofexile.com/forum/view-thread/4023062) / [Maxroll mirror](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes).
+
+**Verified in the notes:**
+
+- **Interludes removed** (content moved; EA characters returned to Kingsmarch); six quests disabled.
+- **Atlas tree recreated** — **75 points to fully allocate**; points from icon maps in fortress/quests; fortress-completion-for-points mechanic removed.
+- **League pinnacles grant 3 Atlas points** (was 6; Expedition unaffected).
+- **Reforging Bench renamed to Forgemaster's Workbench**.
+- **Charm slots max 6** (was 3).
+- **Crit overhaul** (tree/jewel increased-crit removed; weapon flat crit → local increased; Critical Weakness +1% total crit, 8s, 10 stacks; Supercritical 75%; Oracle Forced Outcome 50% less).
+- **macOS support** (standalone + Steam clients).
+- **Turkish language** support.
+- **In-game controller / Keyboard & Mouse UI switch**.
+- **Separate PoE accounts for both players in local 2-player co-op**.
+- **EA character creation disabled** at full launch.
+
+**STILL UNCONFIRMED in the notes** `(unconfirmed)`:
+
+- Exact launch hour of Dec 11.
+- Explicit F2P statement (not restated in patch notes).
+- New supporter pack details.
+- The **three faction names** (Karui/Ezomyte/Maraketh from press remain `(unconfirmed)`).
+- **Challenge armour set name**: notes say **Oathsworn Guard**, Maxroll mirror mentions "Lordsworn" — conflict `(unconfirmed)`.
+- **Steam Deck Verified** status at 1.0.
+- **2H weapons ~1.3x damage**: present in notes (was ~1.4x) — confirmed.
+- **Mac M2-series requirement**: notes only say "macOS support" — hardware minimums not stated `(unconfirmed)`.

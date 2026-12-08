@@ -14,7 +14,8 @@
 
 ## Charms
 
-- Replace PoE 1 utility flasks: up to **3 equipped** belt attachments with their own charges that **auto-trigger** on a condition:
+- Replace PoE 1 utility flasks: belt attachments with their own charges that **auto-trigger** on a condition.
+- **1.0.0 patch notes (2026-12-07):** maximum **Charm Slots is now 6** (previously 3); belt implicits now grant +1–2 charm slots (was +1–3); passive bonuses "during Flask Effect" converted to **fixed durations**.
 
 | Charm | Trigger |
 |---|---|

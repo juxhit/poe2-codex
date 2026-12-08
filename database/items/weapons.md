@@ -23,9 +23,15 @@
 | **Talismans** (2H, Druid) | Str/Int `(unconfirmed)` | Unique examples: Amor Mandragora, Fury of the King, Hysseg's Claw, The Flesh Poppet |
 | **Traps** (2H, Shadow utility) | — | Clay/Dart/Spike/Shrapnel/Lead Trap, Bladed/Clamping/Coiled Trap, Incense, Urn, Medallion, Intricate/Refined Trap |
 
+## 1.0 (patch notes 1.0.0, Dec 7, 2026)
+
+- **40+ new sword base types** (Duelist) and **20+ dagger bases + 20+ trap bases** (Shadow); **120+ other new base types** across the game.
+- **Two-handed weapons deal ~1.3x the damage of comparable one-handers.**
+- **18 new weapon suffix modifiers** added.
+
 ## Notes
 
 - No PoE1-style link sockets: supports socket into gems ([crafting/currency-crafting.md](../crafting/currency-crafting.md)).
 - Rune sockets: body armour & two-handers up to 2; one-handers/helmets/gloves/boots 1 ([mechanics/augments-sockets.md](../mechanics/augments-sockets.md)).
 - Weapon sets I/II with weapon-set-specific passives; larger weapons swap slower.
-- Flails = Templar's presumed weapon; Daggers/Traps = Shadow (1.0) — see [classes/future-classes.md](../classes/future-classes.md).
+- Flails = Templar's presumed weapon; Daggers/Traps = Shadow (1.0) — see [classes/shadow.md](../classes/shadow.md); Swords = [classes/duelist.md](../classes/duelist.md).

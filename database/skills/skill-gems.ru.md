@@ -289,11 +289,13 @@ Animus Exchange (жертвует жизнь → Рунный барьер) · A
 - **Умения, присущие предметам:** Abyssal Pact, Bone Blast, Chaos Bolt, Dark Pact, Discipline, Exsanguinate, Feast of Flesh, Firebolt, Freezing Shards, Galvanic Field, Heart of Ice, Mana Drain, Mirror of Refraction, Power Siphon, Purity of Fire/Ice/Lightning, Reap, Sigil of Power, Skeletal Warrior, Solar Orb, Soulrend, Spellslinger (Мета), Unleash, Volatile Dead, Wither, Consecrate и др.
 - **Даваемые ascendancy/уникальными предметами:** Untether, Decompose, Icestorm, Lightning Bolt, Molten Crash/Shower, Cast on Block, Cast on Charm Use, Thundergod's Wrath, Called Shots, Mirage Deadeye, Hollow Form/Focus/Resonance, Demon Form, Unbound Avatar, Meditate, Sorcery Ward, Temporal Rift, Time Freeze, Elemental Expression/Storm, Summon Infernal Hound, умения джиннов, Concoctions.
 
-## Дополнения 1.0 (11 декабря 2026 — до релиза, часть `(не подтверждено)`)
+## Дополнения 1.0 (патчноуты 1.0.0, опубликованы 7 декабря 2026)
 
-- **Molten Forge** (Warrior): сокрушение булавой, призывающее пылающую наковальню, пропитывающую булавы плавленой мощью.
-- **Soul Extraction** (Witch): канальный захват душ, поглощающий накопленный Decay ради хаос-всплеска.
-- **Умения меча Duelist** (система стойек: Blood/Sand/Ready Stance, «Buried Blades»): **Bloodied Blade**, **Perforate**, **Blade Conduit**, **Cyclone**; с меньшей уверенностью: Sand Scour, Earth Rend, Blade Plunge, Hemorrhage, Rending Dash, Sun Scourge.
-- **Умения кинжалов и ловушек Shadow**: Ethereal Knives, Blade Vortex, Viper Strike `(не подтверждено)`; **8 умений ловушек**, комбинирующихся последовательно — Gas/Fire/Concussive/Shrapnel Trap `(не подтверждено)`; механика Stealth + Shades.
+Источники: [патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [заметки сообщества (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **Умения Duelist** (все названы в патчноутах 1.0.0): **Thundering Blade**, **Wild Fury**, **Charged Slash**, **Cyclone**, **Cleave the Earth**, **Double-Cross**, **Echoing Strike**, **Swift Thrust**, **Eviscerate**, **Gladiator's Art**, **Intimidate**, **Rending Slash**, **Flurry Thrust**, **Rain of Steel**, **Rending Dash**, **Sandstorm Slash**, **Rift Slash**, **Whirling Blades**. Камни поддержки стоек: **Cleaving Stance**, **Defensive Stance**. См. [classes/duelist.ru.md](../classes/duelist.ru.md).
+- **Умения-ловушки Shadow** (детонируют в порядке броска): **Cluster Trap**, **Seismic Trap**, **Lightning Trap**, **Fire Trap**, **Freeze Trap**, **Void Trap**, **Poison Trap**. Поддержки ловушек: **Multiple Traps**, **Cover**, **Concealment**, **Preset Fuse** (ловушки не поражаются многими поддержками атак). Умения на теме тьмы: **Cloak of Darkness**, **Dark Eclipse**. Возвращающиеся: Ethereal Knives, Blade Vortex. См. [classes/shadow.ru.md](../classes/shadow.ru.md).
+- **Molten Forge** (Warrior) и **Soul Extraction** (Witch) фигурируют в патчноутах; полная механика не раскрыта (Soul Extraction взаимодействует с новым дебаффом **Decay**).
+- **Decay** — новый дебафф урона со временем в 1.0; см. [mechanics/ailments.ru.md](../mechanics/ailments.ru.md).
 
 Полные данные по каждому умению: [poe2db Skill_Gems](https://poe2db.tw/us/Skill_Gems).

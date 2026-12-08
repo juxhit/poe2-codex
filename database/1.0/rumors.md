@@ -36,9 +36,19 @@
 
 | Question | Status |
 |---|---|
-| Does Master-at-Arms (Duelist) launch day-one? | Conflicting GGG sources |
-| Assassin vs Saboteur vs Infiltrator — Shadow's final pair? | 2-of-3 sources say Assassin + Infiltrator |
-| Do Shadow traps survive into 1.0 patch notes? | Open |
-| Is "Arcane Archer" the Ranger's third ascendancy? | Datamined, unannounced |
-| Is "Wild Speaker" delayed/renamed (Spirit Walker shipped instead)? | Datamined, unannounced |
+| Does Master-at-Arms (Duelist) launch day-one? | Both Duelist ascendancies confirmed playable in 1.0; exact name unconfirmed (Master-at-Arms vs Weaponmaster) |
+| Assassin vs Saboteur vs Infiltrator — Shadow's final pair? | Assassin + Stalker per 1.0.0 notes; Maxroll's "Infiltrator" rendering unconfirmed |
+| Do Shadow traps survive into 1.0 patch notes? | Confirmed — Cluster/Seismic/Lightning/Fire/Freeze/Void/Poison Trap all in 1.0.0 notes |
+| Is "Arcane Archer" the Ranger's third ascendancy? | Datamined, unannounced — **not** in 1.0.0 notes |
+| Is "Wild Speaker" delayed/renamed (Spirit Walker shipped instead)? | Datamined, unannounced — **not** in 1.0.0 notes |
 | Switch 2 / Mac timing beyond 1.0 M-series Macs? | Mac confirmed; Switch 2 unconfirmed |
+
+## 5. Debunked by 1.0.0 patch notes
+
+> Moved here from speculation on 2026-12-08. These names/systems **do not appear anywhere in the 1.0.0 patch notes** (published Dec 7, 2026) — treat as non-existent for 1.0. Sources: [patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes).
+
+- `[DEBUNKED]` **"Honourbound"** (Duelist ascendancy) — not in the notes. Duelist ships with Knight + Weaponmaster/Master-at-Arms `(name unconfirmed)`.
+- `[DEBUNKED]` **"Bannerlord"** (Duelist ascendancy) — not in the notes.
+- `[DEBUNKED]` **"Glorious Entrance"** (Duelist ascendancy, ghostly chariot) — not in the notes.
+- `[DEBUNKED]` **"Saboteur"** (Shadow ascendancy, Maxroll's read) — not in the notes; Shadow ships with Assassin + Stalker.
+- `[DEBUNKED]` **Shadow "Darkness" resource + "Eclipse" shadow realm system** — no such resource system in the notes; only the skills Cloak of Darkness and Dark Eclipse, plus the keystone Embrace the Night (Nightguard pool).

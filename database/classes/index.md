@@ -1,6 +1,6 @@
 # Classes
 
-**Path of Exile 2** targets **12 classes / 36 ascendancies**. Status as of 2026-11-17 (patch 0.5.x): **8 playable**, Duelist + Shadow ship with 1.0 (Dec 11, 2026), Marauder + Templar follow post-1.0.
+**Path of Exile 2** targets **12 classes / 36 ascendancies**. Status as of 2026-12-08 (patch 1.0.0, Dec 11, 2026): **10 playable** — Duelist + Shadow join at 1.0; Marauder + Templar follow post-1.0.
 
 Every class can use any skill gem — identity comes from attributes, starting tree position, weapons, and ascendancies.
 
@@ -14,6 +14,8 @@ Every class can use any skill gem — identity comes from attributes, starting t
 | [Witch](witch.md) | Int | Infernalist, Blood Mage, Lich (+ Abyssal Lich) |
 | [Huntress](huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](druid.md) | Str/Int | Shaman, Oracle |
-| [Future classes](future-classes.md) | — | Duelist, Shadow, Marauder, Templar |
+| [Duelist](duelist.md) | Str/Dex | Knight, Weaponmaster |
+| [Shadow](shadow.md) | Dex/Int | Assassin, Stalker |
+| [Future classes](future-classes.md) | — | Marauder, Templar |
 
 Attribute-pair map and decision shortcuts: [future-classes.md](future-classes.md) · [guides/class-selection.md](../guides/class-selection.md)

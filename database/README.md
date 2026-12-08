@@ -14,8 +14,8 @@
 | Section | Files | Status |
 |---|---|---|
 | [Game overview](game.md) | 1 | filled |
-| [Classes](classes/) | 9 | filled (8 playable + future) |
-| [Ascendancies](ascendancies/) | 22 | filled (full node lists, 0.5.x) |
+| [Classes](classes/) | 11 | filled (10 playable at 1.0 + future) |
+| [Ascendancies](ascendancies/) | 26 | filled (full node lists for 0.5.x classes; 1.0 ascendancies partial) |
 | [Mechanics](mechanics/index.md) | 21 | filled (combat, damage math, buffs/curses, minions, endgame, leagues, trials, trade) |
 | [Crafting](crafting/index.md) | 14 | filled (all systems + mod tiers + 1.0) |
 | [Items](items/index.md) | 14 | filled (currency, bases, uniques partial) |
@@ -39,7 +39,7 @@
 - **1.0/** — archive of pre-release facts/rumors; after the Dec 11, 2026 patch, verified facts migrate into main sections (checklist in [meta/changelog.md](meta/changelog.md)).
 - **Anchors:** all files use `##`/`###` headers — deep-link like `skills/support-gems.md#system-rules` works on GitHub/Obsidian.
 
-## Classes at a glance (0.5.x — 8 playable)
+## Classes at a glance (1.0 — 10 playable)
 
 | Class | Attributes | Ascendancies |
 |---|---|---|
@@ -51,7 +51,9 @@
 | [Witch](classes/witch.md) | Int | Infernalist, Blood Mage, Lich (+ Abyssal Lich variant) |
 | [Huntress](classes/huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](classes/druid.md) | Str/Int | Shaman, Oracle |
-| [Future](classes/future-classes.md) | — | Duelist + Shadow (1.0), Marauder, Templar (post-1.0) |
+| [Duelist](classes/duelist.md) | Str/Dex | Knight, Weaponmaster |
+| [Shadow](classes/shadow.md) | Dex/Int | Assassin, Stalker |
+| [Future](classes/future-classes.md) | — | Marauder, Templar (post-1.0) |
 
 Endgame target: **12 classes / 36 ascendancies** via post-1.0 league cadence (~4 months).
 

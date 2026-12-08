@@ -2,6 +2,17 @@
 
 > Обновляйте этот файл при каждом обновлении базы после патча. Отметки версий снимков живут в [README.md](../README.md).
 
+## 2026-12-08 — обновление по патчноутам 1.0.0
+
+Применены данные полных патчноутов 1.0.0 (опубликованы 2026-12-07, форум 4023062 + зеркало Maxroll) до запуска 11 декабря:
+
+- guides/campaign-route + mechanics/league-mechanics (EN/RU): Интерлюдии помечены удалёнными в 1.0, отключённые квесты, QoL-квесты; новая секция **Conquerors of Wraeclast** (конфликт Varik/Varric, Blood Lord, 70+ POI, stronghold + 3 фракции `(не подтверждено)`, осады 100+ замков, Commanders, перековка из Treasury, challenges 2/4/6/8 → Oathsworn Guard `(название не подтверждено)` + Totem Pole).
+- crafting: переименование в Forgemaster's Workbench; Fracturing Orb — 4+ *фрактурируемых* модов; Desecrated не фрактурируются; Soul Core of Vezoma; реворк Solvents; Celestial Alloy на крит; Odur's Legacy 7 новых рун; детали перековки 1-0-crafting подтверждены.
+- mechanics/atlas-waystones + pinnacle-bosses: Атлас пересоздан, **75 очков**, очки с карт со значками (механика зачистки крепости удалена), пиннаклы 3 очка (было 6), 6 карт с провалом при смерти, Monster Level в тултипах Waystone.
+- mechanics/damage-calculation + buffs-curses-marks: секция реворка критов (удаление крита с дерева/самоцветов, локальный крит оружия, Critical Weakness, Supercritical 75%, Forced Outcome 50% less, Inevitable Critical удалён); Poison 3 с, Withered +5% DoT (макс. 10), Impale макс. 20, Armour Break 15 с, реворк Corrupted Blood.
+- mechanics/flasks-charms: слоты чармов макс. 6, бонусы флаконов → фиксированная длительность. skills/support-gems: унификация Elemental Penetration, фикс Chain на первый удар, ~68 новых / 12 Lineage / ~40 удалённых саппортов, волна переименований, Ricochet 75/100%.
+- 1.0/confirmed (EN/RU): секция проверки по патчноутам + обновлённый список неподтверждённого; leagues/index: строка 1.0.0 патчноутов, строка 1.0 macOS/турецкий; items/index: секция лут-скейлинга.
+
 ## 2026-11-17 — первичная сборка + три прохода расширения
 
 - v1: README, game.md, classes/ (9), ascendancies/ (22, full node lists), 1.0/ (confirmed + rumors), skeleton folders.

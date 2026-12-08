@@ -7,7 +7,18 @@
 - **Source:** [poe2db.tw/us/Blood_Mage](https://poe2db.tw/us/Blood_Mage)
 - **Note:** Reworked for 1.0 (see [1.0/confirmed.md](../1.0/confirmed.md)).
 
+## 1.0 rework (Dec 11, 2026)
+
+Sources: [1.0.0 patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [Community notes (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **NEW Blood Dominion** — grants the Dominate skill: curse an area; enemies slain inside it are raised under your control.
+- **Crimson Power / Crimson Blade → Crimson Ray** skill — chaining blood tendrils in a cone, dealing Physical damage plus Corrupted Blood.
+- **Gore Spike reworked into Blood Vessel** — stores Life Leeched as Blood, then expels it (exact numbers in the 1.0.0 notes).
+- **Gore Spike node removed** (its crit-scaling effect is gone; see Blood Vessel above).
+
 ## Passive nodes (16, 0.5.x)
+
+> Node list below is 0.5.x — superseded by the 1.0 rework where they conflict.
 
 | Node | Effect |
 |---|---|

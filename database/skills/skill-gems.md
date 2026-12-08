@@ -289,11 +289,13 @@ Animus Exchange (sacrifice Life → Runic Ward) · Animus Splinters (Meta: spend
 - **Item-inherent skills:** Abyssal Pact, Bone Blast, Chaos Bolt, Dark Pact, Discipline, Exsanguinate, Feast of Flesh, Firebolt, Freezing Shards, Galvanic Field, Heart of Ice, Mana Drain, Mirror of Refraction, Power Siphon, Purity of Fire/Ice/Lightning, Reap, Sigil of Power, Skeletal Warrior, Solar Orb, Soulrend, Spellslinger (Meta), Unleash, Volatile Dead, Wither, Consecrate, etc.
 - **Ascendancy/unique-granted:** Untether, Decompose, Icestorm, Lightning Bolt, Molten Crash/Shower, Cast on Block, Cast on Charm Use, Thundergod's Wrath, Called Shots, Mirage Deadeye, Hollow Form/Focus/Resonance, Demon Form, Unbound Avatar, Meditate, Sorcery Ward, Temporal Rift, Time Freeze, Elemental Expression/Storm, Summon Infernal Hound, djinn skills, Concoctions.
 
-## 1.0 additions (Dec 11, 2026 — pre-release, some `(unconfirmed)`)
+## 1.0 additions (patch notes 1.0.0, published Dec 7, 2026)
 
-- **Molten Forge** (Warrior): mace slam summoning a blazing anvil imbuing maces with molten power.
-- **Soul Extraction** (Witch): channeled soul-pull consuming accumulated Decay for a chaos burst.
-- **Duelist sword skills** (stance system: Blood/Sand/Ready Stance, "Buried Blades"): **Bloodied Blade**, **Perforate**, **Blade Conduit**, **Cyclone**; lower-confidence: Sand Scour, Earth Rend, Blade Plunge, Hemorrhage, Rending Dash, Sun Scourge.
-- **Shadow dagger + trap skills**: Ethereal Knives, Blade Vortex, Viper Strike `(unconfirmed)`; **8 Trap skills** comboing in sequence — Gas/Fire/Concussive/Shrapnel Trap `(unconfirmed)`; Stealth mechanic + Shades.
+Sources: [1.0.0 patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [Community notes (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **Duelist skills** (all named in the 1.0.0 notes): **Thundering Blade**, **Wild Fury**, **Charged Slash**, **Cyclone**, **Cleave the Earth**, **Double-Cross**, **Echoing Strike**, **Swift Thrust**, **Eviscerate**, **Gladiator's Art**, **Intimidate**, **Rending Slash**, **Flurry Thrust**, **Rain of Steel**, **Rending Dash**, **Sandstorm Slash**, **Rift Slash**, **Whirling Blades**. Stance support gems: **Cleaving Stance**, **Defensive Stance**. See [classes/duelist.md](../classes/duelist.md).
+- **Shadow trap skills** (detonate in throwing order): **Cluster Trap**, **Seismic Trap**, **Lightning Trap**, **Fire Trap**, **Freeze Trap**, **Void Trap**, **Poison Trap**. Trap supports: **Multiple Traps**, **Cover**, **Concealment**, **Preset Fuse** (traps cannot be hit by many attack supports). Darkness-themed skills: **Cloak of Darkness**, **Dark Eclipse**. Returning: Ethereal Knives, Blade Vortex. See [classes/shadow.md](../classes/shadow.md).
+- **Molten Forge** (Warrior) and **Soul Extraction** (Witch) appear in the notes; full mechanics not detailed (Soul Extraction interacts with the new **Decay** debuff).
+- **Decay** — new damage-over-time debuff in 1.0; see [mechanics/ailments.md](../mechanics/ailments.md).
 
 Full per-skill data: [poe2db Skill_Gems](https://poe2db.tw/us/Skill_Gems).

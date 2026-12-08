@@ -36,9 +36,19 @@
 
 | Вопрос | Статус |
 |---|---|
-| Выйдет ли Master-at-Arms (Duelist) в день релиза? | Противоречивые источники GGG |
-| Assassin vs Saboteur vs Infiltrator — финальная пара Shadow? | 2 из 3 источников называют Assassin + Infiltrator |
-| Доживут ли ловушки Shadow до патчноутов 1.0? | Открыто |
-| "Arcane Archer" — третье вознесение Ranger? | Датамайн, не анонсировано |
-| "Wild Speaker" отложен/переименован (вместо него вышла Spirit Walker)? | Датамайн, не анонсировано |
+| Выйдет ли Master-at-Arms (Duelist) в день релиза? | Оба восхождения Duelist подтверждены в 1.0; точное имя `(не подтверждено)` (Master-at-Arms или Weaponmaster) |
+| Assassin vs Saboteur vs Infiltrator — финальная пара Shadow? | Assassin + Stalker по патчноутам 1.0.0; отрисовка Maxroll «Infiltrator» не подтверждена |
+| Доживут ли ловушки Shadow до патчноутов 1.0? | Подтверждено — Cluster/Seismic/Lightning/Fire/Freeze/Void/Poison Trap все в патчноутах 1.0.0 |
+| "Arcane Archer" — третье вознесение Ranger? | Датамайн, не анонсировано — **нет** в патчноутах 1.0.0 |
+| "Wild Speaker" отложен/переименован (вместо него вышла Spirit Walker)? | Датамайн, не анонсировано — **нет** в патчноутах 1.0.0 |
 | Сроки Switch 2 / Mac за пределами M-серии Mac в 1.0? | Mac подтверждён; Switch 2 не подтверждён |
+
+## 5. Опровергнуто патчноутами 1.0.0
+
+> Перенесено из спекуляций 2026-12-08. Эти имена/системы **нигде не фигурируют в патчноутах 1.0.0** (опубликованы 7 декабря 2026) — для 1.0 считаются несуществующими. Источники: [патчноуты](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes).
+
+- `[ОПРОВЕРГНУТО]` **"Honourbound"** (восхождение Duelist) — нет в патчноутах. Duelist выходит с Knight + Weaponmaster/Master-at-Arms `(не подтверждено)`.
+- `[ОПРОВЕРГНУТО]` **"Bannerlord"** (восхождение Duelist) — нет в патчноутах.
+- `[ОПРОВЕРГНУТО]` **"Glorious Entrance"** (восхождение Duelist, призрачная колесница) — нет в патчноутах.
+- `[ОПРОВЕРГНУТО]` **"Saboteur"** (восхождение Shadow, версия Maxroll) — нет в патчноутах; Shadow выходит с Assassin + Stalker.
+- `[ОПРОВЕРГНУТО]` **Система ресурса «Darkness» + «Eclipse» теневого мира у Shadow** — никакого такого ресурса в патчноутах; только умения Cloak of Darkness и Dark Eclipse, плюс keystone Embrace the Night (пул Nightguard).

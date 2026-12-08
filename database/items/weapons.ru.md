@@ -23,9 +23,15 @@
 | **Талисманы** (двуручные, Druid) | Сила/Интеллект `(не подтверждено)` | Уникальные примеры: Amor Mandragora, Fury of the King, Hysseg's Claw, The Flesh Poppet |
 | **Ловушки** (двуручные, утилити Shadow) | — | Clay/Dart/Spike/Shrapnel/Lead Trap, Bladed/Clamping/Coiled Trap, Incense, Urn, Medallion, Intricate/Refined Trap |
 
+## 1.0 (патчноуты 1.0.0, 7 декабря 2026)
+
+- **40+ новых базовых типов мечей** (Duelist) и **20+ баз кинжалов + 20+ баз ловушек** (Shadow); **120+ других новых баз** по всей игре.
+- **Двуручное оружие наносит ~1.3x урона сопоставимого одноручного.**
+- **Добавлены 18 новых суффикс-модификаторов оружия.**
+
 ## Примечания
 
 - Нет связанных сокетов как в PoE1: камни поддержки вставляются прямо в камни ([crafting/currency-crafting.md](../crafting/currency-crafting.md)).
 - Слоты рун: броня и двуручное до 2; одноручное/шлемы/перчатки/ботинки 1 ([mechanics/augments-sockets.md](../mechanics/augments-sockets.md)).
 - Наборы оружия I/II с пассивками под конкретный набор; крупное оружие меняется медленнее.
-- Кистени = предполагаемое оружие Templar; Кинжалы/Ловушки = Shadow (1.0) — см. [classes/future-classes.md](../classes/future-classes.md).
+- Кистени = предполагаемое оружие Templar; Кинжалы/Ловушки = Shadow (1.0) — см. [classes/shadow.ru.md](../classes/shadow.ru.md); Мечи = [classes/duelist.ru.md](../classes/duelist.ru.md).

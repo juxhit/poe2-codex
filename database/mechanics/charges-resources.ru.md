@@ -43,3 +43,4 @@
 
 - Зеркальный ресурс к Infernal Flame (защитный): Embrace the Darkness — нет Духа (Spirit), базовый максимум Darkness 100 (+10/уровень), урон резервируется из Darkness перед Жизнью/ES.
 - Volatility: получение при наложении статусных эффектов (Inner Turmoil) / при убийстве (малый узел) — 1 Volatility запускает спекуляции; агент не смог независимо подтвердить все детали Volatility `(не подтверждено)`.
+- **Примечание 1.0 (11 декабря 2026):** ресурс Darkness у Acolyte **заменён** keystone **Embrace the Night** — пул **Nightguard** (базовый максимум 100, +10/уровень), резервирование перед Жизнью/ES, длится 5 секунд. См. [ascendancies/acolyte-of-chayula.ru.md](../ascendancies/acolyte-of-chayula.ru.md).

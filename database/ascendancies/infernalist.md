@@ -7,7 +7,22 @@
 - **Source:** [poe2db.tw/us/Infernalist](https://poe2db.tw/us/Infernalist)
 - **Note:** Reworked for 1.0 — spell-casting demon minion, three Infernal Hounds (see [1.0/confirmed.md](../1.0/confirmed.md)).
 
+## 1.0 rework (Dec 11, 2026)
+
+Sources: [1.0.0 patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [Community notes (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **Pyromantic Pact reworked** — grants the granted skill +5% extra Fire damage; non-channelling spells spend extra Mana and deal extra Fire damage based on current Mana, doubled while on High Mana.
+- **Loyal Hellhound** — no longer a Companion; now has a Command skill.
+- **NEW Loyal Pack** — +2 Hellhounds.
+- **NEW Retainer of Kothashi** — Demonologist minion that casts socketed spells.
+- **NEW Infernal Pact** multi-choice node: **Beidat's Pact** (drains Mana, sacrifices Undead Minions, more Spell Damage), **Goor's Pact** (drains Life, Withering Blightflies, more damage-over-time), **Kothashi's Pact** (drains Energy Shield, more Minion Damage).
+- **Beidat's Gaze / Hand / Will** now reserve **33% of Life** (was 25%).
+- **Altered Flesh** — 15% of Physical damage taken as Fire (was 20% as Chaos).
+- **REMOVED:** Bringer of Flame, Grinning Immolation, Seething Body.
+
 ## Passive nodes (18, 0.5.x)
+
+> Node list below is 0.5.x — superseded by the 1.0 rework where they conflict.
 
 | Node | Effect |
 |---|---|

@@ -43,3 +43,4 @@
 
 - Counterpart resource to Infernal Flame (defensive): Embrace the Darkness — no Spirit, base max Darkness 100 (+10/level), damage reserved from Darkness before Life/ES.
 - Volatility: gain on inflicting ailments (Inner Turmoil) / on kill (small node) — 1 Volatility triggers speculations; agent could not independently confirm all Volatility details `(unconfirmed)`.
+- **1.0 note (Dec 11, 2026):** the Acolyte's Darkness resource is **replaced** by the keystone **Embrace the Night** — the **Nightguard** pool (base max 100, +10/level), reserved before Life/ES, reservation lasts 5 seconds. See [ascendancies/acolyte-of-chayula.md](../ascendancies/acolyte-of-chayula.md).

@@ -8,6 +8,8 @@
 ## Fracturing Orb
 
 - Usable on a Rare with **4+ explicit modifiers**; permanently fractures ("locks") one **random** mod.
+- **1.0.0 patch notes (2026-12-07):** now requires the Rare to have at least 4 **fracturable** modifiers (previously just 4 modifiers).
+- **Desecrated modifiers cannot be Fractured** (explicit in 1.0.0 notes).
 - Fractured mods can never be changed.
 - Common strategy: Chaos-spam until the desired mod layout, then fracture.
 - 0.5.0: requires an Atlas specialisation node to use.
@@ -16,6 +18,13 @@
 
 - **Abyssal Bones** desecrate an item, adding an *Unrevealed Desecrated modifier* (removing a random mod if full).
 - Revealed via the **Well of Souls** / Gnawed Bones; Desecrated mods are exclusive affixes controlled by the Abyss omens — see [omens.md](omens.md).
+
+## 1.0.0 patch-note changes (2026-12-07)
+
+- **Soul Core of Vezoma** — new Socketable item added.
+- **Solvents rework** — Frigid/Blazing/Voltaic/Void Solvents now each convert **1 random modifier** to their corresponding type and can no longer generate multiple modifiers of the same type.
+- **Celestial Alloy** on Martial Weapons now grants 5–8% increased **Critical Hit Chance** (previously increased Attack Speed).
+- **Odur's Legacy**: 7 new Runes added; ~15 existing runes rebalanced (see [runeforging.md](runeforging.md)); runes can no longer be socketed into the same-named Unique that provided them.
 
 ## 1.0 "Forgemarked" reforging (Conquerors of Wraeclast)
 

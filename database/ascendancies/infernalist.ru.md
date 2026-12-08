@@ -7,7 +7,22 @@
 - **Источник:** [poe2db.tw/us/Infernalist](https://poe2db.tw/us/Infernalist)
 - **Примечание:** Переработано к 1.0 — заклинающий демон-прислужник, три Infernal Hound (см. [1.0/confirmed.md](../1.0/confirmed.md)).
 
+## Переработка 1.0 (11 декабря 2026)
+
+Источники: [патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [заметки сообщества (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **Pyromantic Pact переработан** — даёт умению +5% дополнительного урона огнём; неканальные заклинания тратят дополнительную ману и наносят дополнительный урон огнём от текущей маны, удвоенно при High Mana.
+- **Loyal Hellhound** — больше не Companion; теперь имеет умение Command.
+- **НОВОЕ Loyal Pack** — +2 Hellhound.
+- **НОВОЕ Retainer of Kothashi** — прислужник-демонолог (Demonologist), кастующий вставленные умения.
+- **НОВОЕ Infernal Pact** — узел с выбором: **Beidat's Pact** (истощает ману, приносит в жертву нежить-прислужников, больше урона заклинаниями), **Goor's Pact** (истощает здоровье, Withering Blightflies, больше урона со временем), **Kothashi's Pact** (истощает Energy Shield, больше урона прислужников).
+- **Beidat's Gaze / Hand / Will** теперь резервируют **33% здоровья** (было 25%).
+- **Altered Flesh** — 15% физического урона принимается как огонь (было 20% как хаос).
+- **УДАЛЕНЫ:** Bringer of Flame, Grinning Immolation, Seething Body.
+
 ## Пассивные умения (18, 0.5.x)
+
+> Список узлов ниже — 0.5.x; там, где противоречит переработке 1.0, устарел.
 
 | Умение | Эффект |
 |---|---|

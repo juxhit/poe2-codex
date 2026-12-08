@@ -7,7 +7,20 @@
 - **Source:** [poe2db.tw/us/Acolyte_of_Chayula](https://poe2db.tw/us/Acolyte_of_Chayula)
 - **Note:** Reworked for 1.0 — Darkness becomes a Keystone; gains a quarterstaff companion (see [1.0/confirmed.md](../1.0/confirmed.md)).
 
+## 1.0 rework (Dec 11, 2026)
+
+Sources: [1.0.0 patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [Community notes (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+
+- **NEW Order of the Keepers** — Flamekeeper companion (quarterstaff).
+- **NEW Shared Teachings** — grants the Dreamer's Path skill.
+- **Unravelling** now requires Lucid Dreaming and becomes a **4-option multi-choice**: the original effect, or Chaos→Freeze build-up, or Flammability→Ignite, or Shock chance.
+- **Chayula's Gift** — +20% of Physical damage taken as Chaos.
+- **REMOVED:** Inner Turmoil.
+- **Embrace the Darkness replaced** by the keystone **Embrace the Night** (Nightguard pool — see [mechanics/charges-resources.md](../mechanics/charges-resources.md)).
+
 ## Passive nodes (21, 0.5.x)
+
+> Node list below is 0.5.x — superseded by the 1.0 rework where they conflict.
 
 | Node | Effect |
 |---|---|

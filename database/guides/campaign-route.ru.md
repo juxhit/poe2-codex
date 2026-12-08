@@ -1,4 +1,6 @@
-# Оптимальный маршрут кампании (Акты 1–4 + Интерлюдии)
+# Оптимальный маршрут кампании (Акты 1–4; Интерлюдии удалены в 1.0)
+
+> **Патчноуты 1.0.0 (2026-12-07):** **Интерлюдии удалены** — их контент перенесён в другие части игры, заменён Актами 5–6. Персонажи EA из Интерлюдий возвращены в **Kingsmarch**. Отключённые квесты: *Recruiting the Ezomytes, Recruiting the Maraketh, Recruiting the Vaal, Clearing the Way, Howling Winds, Siege of Oriath*. QoL-квесты: **Una** теперь вызывается прямо в **Grim Tangle** (без возврата в Clearfell); квест Акта 1 **Finding the Forge** теперь начинается через **Renly** после лечения Hooded One в Clearfell.
 
 > Источник: [Maxroll Campaign Guide](https://maxroll.gg/poe2/getting-started/path-of-exile-2-campaign-guide). Награды за квесты: [campaign-quests.md](campaign-quests.md). Советы: [leveling.md](leveling.md)
 
@@ -41,7 +43,7 @@ flowchart TD
 3. Halls of the Dead (**3 Tattoos ПОСТОЯННЫЕ**; **Yama: +2 очка**).
 4. Arastas (Torvian) → The Excavation (Benedictus) → Ngakanu → Heart of the Tribe (**Tavakai** босс акта).
 
-## Интерлюдии (удаляются, когда на 1.0 выйдут Акты 5–6)
+## Интерлюдии (**УДАЛЕНЫ в 1.0** — контент перенесён; маршрут сохранён для архива)
 
 **I1 Curse of Holten** (город: The Refuge): Scorched Farmlands → Stones of Serle → Blackwood → Holten (Ferryman продаёт Greater Runes) → Wolvenhold (**Oswin: +2 очка**) → Holten Estate (Elswyth — соло-подход).
 
@@ -49,7 +51,7 @@ flowchart TD
 
 **I3 Doryani's Contingency** (город: The Glade): Ashen Forest → Kriar Village (**Lythara: +40 Spirit**) → Glacial Tarn → Howling Caves (**Yeti: +2 очка**) → Kriar Peaks (**Elder Madox: бесплатный уник**) → Etched Ravine → Cuachic Vault.
 
-**Финал:** вернуться в Kingsmarch → Hooded One «Siege of Oriath» (**+2 очка**) → Oriath → **эндгейм/Атлас**.
+**Финал:** вернуться в Kingsmarch → Hooded One «Siege of Oriath» (**+2 очка**) → Oriath → **эндгейм/Атлас**. *(В 1.0 квест Siege of Oriath отключён; в эндгейм попадают через Акты 5–6.)*
 
 ## Общие правила
 
