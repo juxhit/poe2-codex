@@ -5,7 +5,7 @@
 ## Death penalty (EA rules)
 
 - **Softcore:** no XP penalty during the campaign; from **~level 65** (map-device areas), death costs **10% of XP toward the current level** — you **cannot de-level**. Controversial; retained through 0.5.x.
-- **Hardcore:** permanent death — on dying, the character + inventory **migrate to Standard**; the **HC stash stays in Hardcore** for your next HC character. PvP deaths also delete the HC character. No stash removal on death.
+- **Hardcore:** permanent death — on dying, the character + inventory **migrate to the parent Standard league** (in 1.0 challenge leagues HC is parented to that league's Standard variant — die in Hardcore Conquerors of Wraeclast → continue in Standard Conquerors of Wraeclast, per the GGG news post); the **HC stash stays in Hardcore** for your next HC character. PvP deaths also delete the HC character. No stash removal on death.
 - **SSF** exists as an opt-in checkbox; migrating an SSF character reportedly leaves stash gear/gems behind `(unconfirmed, single source)`.
 
 ## Trade

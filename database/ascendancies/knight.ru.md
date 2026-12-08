@@ -3,9 +3,11 @@
 - **Класс:** [Duelist](../classes/duelist.ru.md)
 - **Тематика:** Офицер и командир — тема спутника Squire из анонса Duelist (история — [1.0/rumors.ru.md](../1.0/rumors.ru.md)).
 
-**Полные списки узлов ещё не опубликованы; патчноуты 1.0.0 не содержат узлов новых восхождений.**
+**Списки узлов опубликованы как изображения дерева (GGG CDN) — текстовый список пока не опубликован:**
+- [Дерево Knight, часть 1](https://web.poecdn.com/public/news/2026-12-08/Knight1.png)
+- [Дерево Knight, часть 2](https://web.poecdn.com/public/news/2026-12-08/Knight2.png)
 
-- **Источник:** [патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes)
+- **Источник:** [официальный пост GGG](https://pathofexile2.com/community/post/683) (Content Update 1.0.0)
 
 ## Статус
 

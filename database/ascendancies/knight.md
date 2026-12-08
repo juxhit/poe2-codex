@@ -3,9 +3,11 @@
 - **Class:** [Duelist](../classes/duelist.md)
 - **Theme:** Officer and commander — the Squire-companion theme from the Duelist reveal (see [1.0/rumors.md](../1.0/rumors.md) history).
 
-**Full node lists not yet published; the 1.0.0 patch notes do not include new ascendancy nodes.**
+**Node lists published as tree images (GGG CDN) — text list pending:**
+- [Knight tree, part 1](https://web.poecdn.com/public/news/2026-12-08/Knight1.png)
+- [Knight tree, part 2](https://web.poecdn.com/public/news/2026-12-08/Knight2.png)
 
-- **Source:** [1.0.0 patch notes](https://www.pathofexile.com/forum/view-thread/4023062) · [Maxroll full notes](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes)
+- **Source:** [Official GGG news post](https://pathofexile2.com/community/post/683) (Content Update 1.0.0)
 
 ## Status
 

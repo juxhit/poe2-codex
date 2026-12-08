@@ -42,6 +42,67 @@ Mageblood (эффекты магического пояса применяютс
 
 Переименования 0.5.0: Sekhema's Resolve → Safrin's Resolve / Zaida's Longevity / Eshtera's Path.
 
+## Новое в 1.0 (официальный список)
+
+Полный официальный список из [поста GGG](https://pathofexile2.com/community/post/683) (66 предметов):
+
+Abyssus · Aegis Aurora · Agnar · Ancestral Commander · Ashcaller · Belmund's Bandolier · Belmund's Bane · Benevolence · Blue Tongue · Bonemeld · Conqueror's Demand · Cradle of Blood · Daresso's Defiance · Death's Hand · Domhan's Despair · Dreadroar · Duskblight · Edge of Confluence · Elysium · Ervig's Ruin · Fellflight · Fidelio · Gatecrasher · Graveturn Bell · Greentusk · Hand of the Lords · Hand of Weeping Black · Hiltless · Hinekora's Will · Iter Exilium · Kaom's Roots · Makoto · Nighthowl · Nightwalker · Oro's Sacrifice · Penance · Reach of Night · Redbeak · Reins of the Lord · Requiem · Riptide · Sable Edge · Screamcatcher · Seven-League Step · Shattered Moon · Shiversting · Siegebreaker · Solerai's Radiance · Sorrowshroud · Spinehail · Stalwart Ode · The Celestial Brace · The Flame of Hope · The Hallowed Monarch · The Honoured Dead · The Leviathan · The River · The Sands of Time · The Thaumic Draw · The Wanderer · The Watcher in the Dark · Torchoak Step · Vile Communion · Windripper · Winter's Bite · Zalatl's Ire
+
+## Переработанные в 1.0
+
+Официально переработанные уникальные предметы из поста GGG, по строке на предмет:
+
+- Aerisvane's Wings → переименован в **Pledge of Absolution**; масштабирование брони/уклонения, Deflection от брони и Divine Strikes при полностью разломанной броне.
+- Alpha's Howl — теперь даёт умение **Werewolf Pack** (взрывающиеся стаи оборотней, усиливаются Lunar Blessing) и модификатор Packleader; +60 Духа.
+- Apron of Emiran — большой рост уклонения/ЭЩ; умение **Guillotine** (гильотина с неба, массивные кровотечения и добивания) с баффом Executioner.
+- Ashrend — умение **Oaksworn Flame** (вулканические корни Oaksworn, буст огненного урона).
+- Beetlebite — теперь ранний дроп во 2-м акте на базе Threaded Shoes; умение **Beetle Swarm** (жуки, взрывающиеся с разломом брони).
+- Birth of Fury — умение **Flamewalker** (след подожжённой земли от Ngamahu, поджоги распространяются).
+- Bloodbarrier — Corrupted Blood при блоке теперь 200% макс. жизни; физический урон равен % Corrupted Blood цели при Parried.
+- Blood Price — теперь Blood Magic; атаки получают физический урон от % стоимости жизни; враги в Присутствии резервируют минимум 10% жизни.
+- Blue Flame Bracers — холодный урон усиливает Flammability/поджоги; умение **Frostflame** (Volatile Ice на подожжённых).
+- Briskwrap — набор на потребление трупов (заряды фляк, шанс заряда ярости) + Deflection от уклонения.
+- Byrnabas — умение **Storm Caster** (торнадо молнии/холода); холодный и молниевый варианты, +1 лимит Storm-умений.
+- Candlemaker — умение **Candlemaker's Incinerate**: каналённый поток огня с поджогами, усиляется потреблением Fire Infusion.
+- Deathblow — система стаков Reaper's Touch: добивания через трату стаков, получаемых за убийства редких/уникальных.
+- Dustbloom — бафф **Fragile Regrowth** (до 10 стаков, теряются при ударе ради масштабного восстановления жизни/маны).
+- Everlasting Gaze — теперь Zealot's Oath и умение **Blessing of Lunaris** (холодный бафф + лунные лучи).
+- Forgotten Warden — приспешники Spirit Vessel могут триггерить Slam/Warcry-эффекты (Molten Fissures, Earthshatter).
+- Gloomform — умение **Shadow Illusion** (взрывающиеся Shade при кувырке); враги в Присутствии ослеплены.
+- Hinekora's Sight — точность/уклонение удвоены; теряет Future-Past, теперь гарантированные криты атак.
+- Icetomb — умение **Arctic Tomb** (ледяной барьер до 10 стадий со взрывом при разрушении); +75% сопротивления холоду.
+- Idle Hands — умение **Idle Hands**: периодические Куклы, кастующие ваши чары, со стаками Skill Speed за разные чары.
+- Igniferis — улучшенная конверсия регенерации; бесплатная персистентная аура **Warmth** (реген/рекуп для вас и союзников).
+- Infernoclasp → переименован в **Molten Tenet**, снова добывается; огненный пояс брони.
+- Keelhaul — ускоренный набор зарядов фляк; триггер **Geyser** на ближних врагах при использовании фляги.
+- Kingsguard → переименован в **The Biting Gale**; набор на дефлект при зарядах выносливости.
+- Lifesprig — больше нет вампиризма жизнью; регенерация после недавнего каста; после 200 маны следующее plant-умение — Overgrown.
+- Ligurium Talisman — умение **Self Sacrifice** (жертвуйте жизнью ради восстановления в виде ЭЩ).
+- Nebuloch — больше не тратит заряды выносливости на криты; тратит заряд ради 150% урона как доп. хаос, +шанс крита.
+- Nightscale — персистентный бафф **Siren's Scales** (высасывает ману, снижает физический/холодный урон).
+- Pragmatism — теперь Maji Platemail; Wildwood Empowerment Bonuses за каждый чарм; +слоты чармов.
+- Obern's Bastion — умение **Bastion of Light** (заряжаемый на месте бастион с мощным баффом на освящённой земле).
+- Pandemonius — умение **Heart of Ice**; инвертирует сопротивления монстров у замороженных врагов.
+- Powertread — remnants с зарядами силы; умение **Power Leylines** (линии на земле, дающие заряды силы).
+- Quatl's Molt — умение **Serpent Bearer** (накопленный при спринте выброс яда с Necrotic Poison).
+- Radiant Grief — теперь даёт сокетируемое умение **Radiance** (масштабируемый поджог с поддержками).
+- Rondel of Fragility — перебаланс; стакающийся бафф умения **Empower Medallion**.
+- Serpent's Egg — теперь «инкубируется» при дропе; вылупляется после 1000 убийств (старые предметы не вылупляются).
+- Surefooted Sigil — прыжковые умения дают Agility (временные бонусы спринта).
+- Stone of Lazhwar — шанс блока за максимум маны, потеря маны при блоке.
+- Trampletoe — урон от перебора теперь масштабируется от перебившего удара.
+- The Dancing Mirage → переименован в **Vow of Noama**; умение **Dancing Mirages** (телепорт на прошлую позицию + стаки Tailwind).
+- The Infinite Pursuit — hazard-умение **Bonespear Field**.
+- Thunderstep — снова добывается; **Thunderous Impact** при приземлении прыжков, Shocked Ground.
+- Tidebreaker — умение **Anchor Drop** (якорь Brine King с неба после тяжёлого оглушения редкого/уникального).
+- Titanrot Cataphract — не может быть Light Stunned; умение **Stone Ward** (каменная броня-guard).
+- Umbilicus Immortalis — теперь Rawhide Belt; нежить-приспешники не могут быть убиты (со штрафом к урону), фляги действуют на приспешников.
+- Windscream — теперь даёт Whispers of Doom.
+- Xoph's Blood — теперь Avatar of Fire и нем-fire урон принимается как огонь.
+- Zerphi's Serape — теперь Torment Jacket; Soul Eater + обмен регенерации жизни на души.
+
+Примечание: отдельная серия **Rebalanced**-предметов (Adonia's Ego, Headhunter, Nebuloch и др.) с численными правками есть в посте — здесь не расписана.
+
 ## Пробелы в данных
 
-Полный список уникальных предметов 0.5.x: [индексы уникальных предметов poe2db](https://poe2db.tw/us/Items) · 1.0 добавляет 40+ новых / перерабатывает 70+ — обновить после 11 декабря 2026.
+Полный список уникальных предметов 0.5.x: [индексы уникальных предметов poe2db](https://poe2db.tw/us/Items) · детали переработок по каждому предмету: [пост GGG](https://pathofexile2.com/community/post/683).

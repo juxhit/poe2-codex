@@ -14,8 +14,8 @@ Every class can use any skill gem — identity comes from attributes, starting t
 | [Witch](witch.md) | Int | Infernalist, Blood Mage, Lich (+ Abyssal Lich) |
 | [Huntress](huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](druid.md) | Str/Int | Shaman, Oracle |
-| [Duelist](duelist.md) | Str/Dex | Knight, Weaponmaster |
-| [Shadow](shadow.md) | Dex/Int | Assassin, Stalker |
+| [Duelist](duelist.md) | Str/Dex | Knight, Master at Arms |
+| [Shadow](shadow.md) | Dex/Int | Assassin, Infiltrator |
 | [Future classes](future-classes.md) | — | Marauder, Templar |
 
 Attribute-pair map and decision shortcuts: [future-classes.md](future-classes.md) · [guides/class-selection.md](../guides/class-selection.md)

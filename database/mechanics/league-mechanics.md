@@ -78,12 +78,12 @@ flowchart TD
 
 > Source: [official patch notes](https://www.pathofexile.com/forum/view-thread/4023062).
 
-- Join **Varik** (spelled **Varric** in the Maxroll mirror — conflict, name unconfirmed) and his mercenaries in a new endgame storyline to stop the awakening of the ancient **Blood Lord**: rescue allies, locate enemy fortifications, deploy troops, and lead your army.
-- **Supply caches** are hidden throughout campaign areas; defeat the guards and bring supplies back to Varik to plan the next move.
+- Join **Varric** (officially confirmed in the GGG news post) and his mercenaries in a new endgame storyline to stop the awakening of the ancient **Blood Lord**: rescue allies, locate enemy fortifications, deploy troops, and lead your army.
+- **Supply caches** are hidden throughout campaign areas; defeat the guards and bring supplies back to Varric to plan the next move.
 - **70+ new points of interest** in the campaign for recruiting troops and unique quests.
-- In endgame, work with Varik to establish a **stronghold** and join one of **three factions** (names not stated in notes `(unconfirmed)`), each with a distinct fortress style and unique troops.
+- In endgame, work with Varric to establish a **stronghold** and join one of **three factions** (names not stated in notes `(unconfirmed)`), each with a distinct fortress style and unique troops.
 - **Treasury crafting material**: found in captured castle vaults; used for **Reforging**, which replaces unwanted modifiers with random permanently **Fractured** modifiers (locked even after further crafting) — see [crafting/1-0-crafting.md](../crafting/1-0-crafting.md).
 - **Commanders system**: assign troops and **Waystones** to commanders; armies clear Maps and return with rewards (delegated Atlas progression).
 - **Server-wide faction war**: 100+ castles to assault league-wide; capturing castles grants benefits such as increased **Item Rarity**, unlocks special reward-modified Maps, and any held castle serves as an **Atlas launch point**.
-- **Challenges**: first PoE2 challenge league. Completing 2/4/6/8 challenges awards pieces of the **Oathsworn Guard Armour Set** (Maxroll mirror mentions "Lordsworn" — mirror conflict, name `(unconfirmed)`); every challenge from the 1st awards a **Totem Pole** hideout decoration piece. Rewards exclusive to the league.
-- Standard/Hardcore/SSF variants available; Hardcore deaths migrate to CoW Standard.
+- **Challenges**: first PoE2 challenge league. Completing 2/4/6/8 challenges awards pieces of the **Lordsworn Armour Set** (officially confirmed in the GGG news post); from the 1st challenge onwards and every challenge after, awards a piece of the **Conquerors of Wraeclast Totem** hideout decoration. Rewards exclusive to the league.
+- Standard/Hardcore/SSF variants available; Hardcore variants are parented to their Standard Conquerors of Wraeclast equivalent (die in HC → continue in Standard Conquerors of Wraeclast, not global Standard).

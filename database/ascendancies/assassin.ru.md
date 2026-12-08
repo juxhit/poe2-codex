@@ -3,9 +3,11 @@
 - **Класс:** [Shadow](../classes/shadow.ru.md)
 - **Тематика:** Яд / крит-добиватель — классическая фантазия убийцы в ките кинжалов и ловушек PoE2.
 
-**Полные списки узлов ещё не опубликованы; патчноуты 1.0.0 не содержат узлов новых восхождений.**
+**Списки узлов опубликованы как изображения дерева (GGG CDN) — текстовый список пока не опубликован:**
+- [Дерево Assassin, часть 1](https://web.poecdn.com/public/news/2026-12-08/Assassin_Tree_Part1.png)
+- [Дерево Assassin, часть 2](https://web.poecdn.com/public/news/2026-12-08/Assassin_Tree_Part2.png)
 
-- **Источник:** [патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes)
+- **Источник:** [официальный пост GGG](https://pathofexile2.com/community/post/683) (Content Update 1.0.0)
 
 ## Статус
 

@@ -33,7 +33,7 @@ Details: [classes/future-classes.md](../classes/future-classes.md).
 
 ## New league — "Conquerors of Wraeclast"
 
-- Recruit armies (rescue Varek in Clearfell), plan battles on a battle board and fight alongside them.
+- Recruit armies (rescue Varric in Clearfell), plan battles on a battle board and fight alongside them.
 - Armies consume **Supplies**; troops hired with Gold; rare monsters grant troop types.
 - **Commanders** (e.g., Athela) can clear Atlas maps hands-off with reserve troops.
 - **Treasury rooms** feed a **Reforging/Runeforging** bench that rerolls "Forgemarked" mods into **permanently fractured** modifiers (incl. "blood infused" effects).
@@ -111,8 +111,8 @@ Published Dec 7, 2026 — [forum 4023062](https://www.pathofexile.com/forum/view
 - Exact launch hour of Dec 11.
 - Explicit F2P statement (not restated in patch notes).
 - New supporter pack details.
-- The **three faction names** (Karui/Ezomyte/Maraketh from press remain `(unconfirmed)`).
-- **Challenge armour set name**: notes say **Oathsworn Guard**, Maxroll mirror mentions "Lordsworn" — conflict `(unconfirmed)`.
+- The **three faction names** (Karui/Ezomyte/Maraketh from press remain `(unconfirmed)` — the GGG news post names no factions, only "three factions").
+- ~~Challenge armour set name~~ — resolved: officially **Lordsworn Armour Set** in the GGG news post (the "Oathsworn Guard" mirror name was drift).
 - **Steam Deck Verified** status at 1.0.
 - **2H weapons ~1.3x damage**: present in notes (was ~1.4x) — confirmed.
 - **Mac M2-series requirement**: notes only say "macOS support" — hardware minimums not stated `(unconfirmed)`.

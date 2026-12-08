@@ -2,6 +2,10 @@
 
 > Track this file whenever the base is refreshed after a patch. Snapshot version stamps live in [README.md](../README.md).
 
+## 2026-12-08 — official GGG news post reconciliation
+
+Reconciled mirror conflicts against the official GGG post "Content Update 1.0.0 — Full Release" (pathofexile2.com/community/post/683): ascendancies officially **The Knight + The Master at Arms** (Duelist) and **The Assassin + The Infiltrator** (Shadow; stalker.md renamed to infiltrator.md, tree images linked from GGG CDN); official complete Duelist (23) and Shadow (29) skill lists; challenge rewards = **Lordsworn Armour Set** + Conquerors of Wraeclast Totem; league leader spelling **Varric**; HC CoW parented to its Standard league; official 66 new-unique + reworked-unique lists in items/uniques.md; Shadow lore (Perandus lineage / god Prospero) and Duelist Oriath arenas lore added.
+
 ## 2026-12-08 — 1.0.0 patch notes refresh
 
 Applied findings from the full 1.0.0 patch notes (published 2026-12-07, forum 4023062 + Maxroll mirror) before the Dec 11 launch:

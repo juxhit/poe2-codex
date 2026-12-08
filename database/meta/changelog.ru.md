@@ -2,6 +2,10 @@
 
 > Обновляйте этот файл при каждом обновлении базы после патча. Отметки версий снимков живут в [README.md](../README.md).
 
+## 2026-12-08 — сверка с официальным постом GGG
+
+Конфликты зеркал сведены с официальным постом GGG «Content Update 1.0.0 — Full Release» (pathofexile2.com/community/post/683): восхождения официально **The Knight + The Master at Arms** (Duelist) и **The Assassin + The Infiltrator** (Shadow; stalker.md переименован в infiltrator.md, привязаны изображения деревьев с GGG CDN); полные официальные списки умений Duelist (23) и Shadow (29); награды челленджей = **Lordsworn Armour Set** + Conquerors of Wraeclast Totem; написание имени лидера лиги — **Varric**; HC CoW привязан к Standard-варианту своей лиги; официальные списки 66 новых и переработанных уникальных предметов в items/uniques.md; добавлен лор Shadow (род Perandus / бог Prospero) и лор Duelist (арены Oriath).
+
 ## 2026-12-08 — обновление по патчноутам 1.0.0
 
 Применены данные полных патчноутов 1.0.0 (опубликованы 2026-12-07, форум 4023062 + зеркало Maxroll) до запуска 11 декабря:

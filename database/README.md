@@ -51,8 +51,8 @@
 | [Witch](classes/witch.md) | Int | Infernalist, Blood Mage, Lich (+ Abyssal Lich variant) |
 | [Huntress](classes/huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](classes/druid.md) | Str/Int | Shaman, Oracle |
-| [Duelist](classes/duelist.md) | Str/Dex | Knight, Weaponmaster |
-| [Shadow](classes/shadow.md) | Dex/Int | Assassin, Stalker |
+| [Duelist](classes/duelist.md) | Str/Dex | Knight, Master at Arms |
+| [Shadow](classes/shadow.md) | Dex/Int | Assassin, Infiltrator |
 | [Future](classes/future-classes.md) | — | Marauder, Templar (post-1.0) |
 
 Endgame target: **12 classes / 36 ascendancies** via post-1.0 league cadence (~4 months).

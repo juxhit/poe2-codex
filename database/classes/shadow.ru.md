@@ -2,11 +2,15 @@
 
 - **Характеристики:** гибрид Ловкость/Интеллект
 - **Оружие:** Кинжалы (20+ базовых типов) + Ловушки (20+ базовых типов); акцент на незаметности
-- **Источники:** [Патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [Полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes) · [Заметки сообщества (EN)](https://github.com/jackietieu/path-of-exile-2-1.0-patch-notes-en)
+- **Источники:** [официальный пост GGG](https://pathofexile2.com/community/post/683) · [Патчноуты 1.0.0](https://www.pathofexile.com/forum/view-thread/4023062) · [Полные патчноуты Maxroll](https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes)
 
 ## Стиль игры
 
 Неуловимый убийца: рывок в дым, удар из незаметности умениями кинжалов или установка серий ловушек, детонирующих в порядке броска. Быстрый стиль с упором на позиционирование, построенный на том, чтобы оставаться невидимым.
+
+## Лор
+
+Официально (пост GGG): Shadow — **потомок рода Perandus**; когда-то он полагался на богатство отца, чтобы спасти себе жизнь, а теперь должен тёмному богу **Prospero**, чьё покровительство всегда имеет цену.
 
 ## Механика класса — Незаметность (Stealth)
 
@@ -14,10 +18,8 @@
 
 ## Набор умений — Ловушки (1.0)
 
-Ловушки детонируют в порядке броска. Подтверждённые умения-ловушки в патчноутах 1.0.0: **Cluster Trap**, **Seismic Trap**, **Lightning Trap**, **Fire Trap**, **Freeze Trap**, **Void Trap**, **Poison Trap** (7 названных ловушек).
+Полный официальный список умений (пост GGG, 29 умений): **Blade of Night**, **Blade Vortex**, **Cloak of Darkness**, **Cluster Trap**, **Cobra Lash**, **Concussive Trap**, **Contingency Plan**, **Detonate**, **Duplicity**, **Eclipse**, **Electrocution Trap**, **Ethereal Knives**, **Fire Trap**, **Freezing Trap**, **Grim Bargain**, **Jagged Edge**, **Nightmare**, **Null Trap**, **Pestilent Volley**, **Poison Trap**, **Scrap Collector**, **Shadow Assault**, **Shadow Extraction**, **Shroud**, **Viper's Bite**, **Viper Strike**, **Weaver's Trap**, **Whirling Blades**, **Whispers of the Damned**. Ловушки детонируют в порядке броска.
 Поддержки ловушек: **Multiple Traps**, **Cover**, **Concealment**, **Preset Fuse**. Ловушки не поражаются многими поддержками атак.
-
-Также подтверждены: **Cloak of Darkness**, **Dark Eclipse** (умения на теме тьмы; преданонсная «система ресурса Darkness/Eclipse» в патчноутах **отсутствует** — см. [1.0/rumors.ru.md](../1.0/rumors.ru.md#опровергнуто-патчноутами-100)). Возвращающиеся умения: Ethereal Knives, Blade Vortex. 166 пассивок Shadow.
 
 ## Keystone
 
@@ -27,7 +29,6 @@
 
 | Восхождение | Стиль | Файл |
 |---|---|---|
-| Assassin | Тема яда/крит-добивания | [assassin.md](../ascendancies/assassin.md) |
-| Stalker | Тема теневого выслеживания | [stalker.md](../ascendancies/stalker.md) |
+| The Assassin | Тема яда/крит-добивания | [assassin.ru.md](../ascendancies/assassin.ru.md) |
+| The Infiltrator | Тема оперативника-диверсанта (официально подтверждено) | [infiltrator.ru.md](../ascendancies/infiltrator.ru.md) |
 
-> Примечание: Maxroll отрисовывает второе восхождение как «The Infiltrator»; точное игровое имя (Stalker или Infiltrator) `(не подтверждено)` до релиза.

@@ -51,8 +51,8 @@
 | [Witch](classes/witch.md) | Int | Infernalist, Blood Mage, Lich (+ вариант Abyssal Lich) |
 | [Huntress](classes/huntress.md) | Dex | Amazon, Ritualist, Spirit Walker |
 | [Druid](classes/druid.md) | Str/Int | Shaman, Oracle |
-| [Duelist](classes/duelist.ru.md) | Str/Dex | Knight, Weaponmaster |
-| [Shadow](classes/shadow.ru.md) | Dex/Int | Assassin, Stalker |
+| [Duelist](classes/duelist.ru.md) | Str/Dex | Knight, Master at Arms |
+| [Shadow](classes/shadow.ru.md) | Dex/Int | Assassin, Infiltrator |
 | [Future](classes/future-classes.ru.md) | — | Marauder, Templar (после 1.0) |
 
 Цель эндгейма: **12 классов / 36 вознесений** через пост-релизный ритм лиг (~4 месяца).

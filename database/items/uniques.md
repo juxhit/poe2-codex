@@ -42,6 +42,67 @@ Flasks: Blood of the Warrior · Lavianga's Spirits · Uhtred's Chalice · Olroth
 
 0.5.0 renames: Sekhema's Resolve → Safrin's Resolve / Zaida's Longevity / Eshtera's Path.
 
+## New in 1.0 (official list)
+
+Complete official list from the [GGG news post](https://pathofexile2.com/community/post/683) (66 items):
+
+Abyssus · Aegis Aurora · Agnar · Ancestral Commander · Ashcaller · Belmund's Bandolier · Belmund's Bane · Benevolence · Blue Tongue · Bonemeld · Conqueror's Demand · Cradle of Blood · Daresso's Defiance · Death's Hand · Domhan's Despair · Dreadroar · Duskblight · Edge of Confluence · Elysium · Ervig's Ruin · Fellflight · Fidelio · Gatecrasher · Graveturn Bell · Greentusk · Hand of the Lords · Hand of Weeping Black · Hiltless · Hinekora's Will · Iter Exilium · Kaom's Roots · Makoto · Nighthowl · Nightwalker · Oro's Sacrifice · Penance · Reach of Night · Redbeak · Reins of the Lord · Requiem · Riptide · Sable Edge · Screamcatcher · Seven-League Step · Shattered Moon · Shiversting · Siegebreaker · Solerai's Radiance · Sorrowshroud · Spinehail · Stalwart Ode · The Celestial Brace · The Flame of Hope · The Hallowed Monarch · The Honoured Dead · The Leviathan · The River · The Sands of Time · The Thaumic Draw · The Wanderer · The Watcher in the Dark · Torchoak Step · Vile Communion · Windripper · Winter's Bite · Zalatl's Ire
+
+## Reworked in 1.0
+
+Official reworked uniques from the GGG news post, one line per item:
+
+- Aerisvane's Wings → renamed **Pledge of Absolution**; armour/evasion scaling + Deflection-from-Armour and Divine Strikes when Armour Fully Broken.
+- Alpha's Howl — now grants the **Werewolf Pack** skill (exploding werewolf companions, buffable by Lunar Blessing) and the Packleader modifier; +60 Spirit.
+- Apron of Emiran — big evasion/ES boost; grants the **Guillotine** skill with the Executioner culling buff.
+- Ashrend — grants the **Oaksworn Flame** skill (volcanic Oaksworn roots granting fire damage boost).
+- Beetlebite — now an early-game Act 2 drop on Threaded Shoes; grants the **Beetle Swarm** skill (armour-breaking exploding beetles).
+- Birth of Fury — now grants the **Flamewalker** skill (Ngamahu ignited-ground trail, ignites spread).
+- Bloodbarrier — corrupted blood on block now 200% of max Life; gains physical damage equal to % of target's Corrupted Blood on Parried.
+- Blood Price — now Blood Magic; attacks gain phys damage equal to % of Life Cost; enemies in Presence have min 10% Life Reserved.
+- Blue Flame Bracers — cold damage contributes to Flammability/Ignite; grants **Frostflame** (Volatile Ice on ignited enemies).
+- Briskwrap — corpse-consumption kit (flask charges, frenzy chance) + deflection from evasion.
+- Byrnabas — grants **Storm Caster** (lightning/cold tornadoes); cold and lightning variants, +1 Storm skill limit.
+- Candlemaker — grants **Candlemaker's Incinerate**, a channelled ignite torrent boosted by Fire Infusion consumption.
+- Deathblow — Reaper's Touch stacking system: culling strikes via spending stacks gained from rare/unique kills.
+- Dustbloom — grants **Fragile Regrowth** buff (up to 10 stacks, lost on hit for big life/mana recovery) + regen/flask stats.
+- Everlasting Gaze — now grants Zealot's Oath and the **Blessing of Lunaris** skill (cold buff + moonbeams).
+- Forgotten Warden — Spirit Vessel minions can trigger Slam/Warcry effects (Molten Fissures, Earthshatter).
+- Gloomform — grants the **Shadow Illusion** skill (exploding Shades on dodge roll); enemies in Presence are Blinded.
+- Hinekora's Sight — accuracy/evasion doubled; loses Future-Past, now Inevitable Attack Critical Hits.
+- Icetomb — grants the **Arctic Tomb** skill (10-stage frozen barrier, icy blast on break); +75% cold res.
+- Idle Hands — grants the **Idle Hands** skill: periodic Puppets of yourself casting your spells, stacking Skill Speed per different spell.
+- Igniferis — improved regen conversion; grants free Persistent **Warmth** aura (regen/recoup for you and allies).
+- Infernoclasp → renamed **Molten Tenet**, obtainable again; fire-focused armour belt.
+- Keelhaul — flask charge scaling; triggers **Geyser** on nearby enemies when using a flask.
+- Kingsguard → renamed **The Biting Gale**; Endurance-charge deflection kit.
+- Lifesprig — no longer life leech; regen if spell used recently; after 200 mana spent, next plant skill is Overgrown.
+- Ligurium Talisman — grants the **Self Sacrifice** skill (sacrifice Life to regenerate it as ES).
+- Nebuloch — no longer crit-consumes Endurance charges; consumes one for 150% extra Chaos damage, +crit chance.
+- Nightscale — grants the **Siren's Scales** persistent buff (mana drain, reduced phys/cold damage taken).
+- Pragmatism — now Maji Platemail; grants Wildwood Empowerment Bonuses per charm; +charm slots.
+- Obern's Bastion — grants the **Bastion of Light** skill (charged stationary bastion with big buff on Consecrated Ground).
+- Pandemonius — grants **Heart of Ice**; inverts monster elemental resists vs frozen enemies.
+- Powertread — power-charge remnants; grants **Power Leylines** skill (ground leylines granting power charges).
+- Quatl's Molt — grants the **Serpent Bearer** skill (stored sprint venom burst of Necrotic Poison).
+- Radiant Grief — now grants the socketable **Radiance** skill (scalable ignite with supports).
+- Rondel of Fragility — retuned; grants the stacking **Empower Medallion** skill buff.
+- Serpent's Egg — now Incubating on drop; hatches after 1000 kills (old items stay unhatchable).
+- Surefooted Sigil — leap skills grant Agility (temporary sprint benefits).
+- Stone of Lazhwar — block chance per max mana, lose mana on block.
+- Trampletoe — overkill damage retuned to scale with the overkilling hit.
+- The Dancing Mirage → renamed **Vow of Noama**; grants **Dancing Mirages** (teleport to past location + Tailwind stacks).
+- The Infinite Pursuit — grants the **Bonespear Field** hazard skill.
+- Thunderstep — obtainable again; grants **Thunderous Impact** on leap landings, Shocked Ground.
+- Tidebreaker — grants the **Anchor Drop** skill (Brine King anchor slam after heavy-stunning a rare/unique).
+- Titanrot Cataphract — cannot be Light Stunned; grants the **Stone Ward** guard-armour skill.
+- Umbilicus Immortalis — now Rawhide Belt; undead minions cannot be killed (with damage penalty), flasks apply to minions.
+- Windscream — now grants Whispers of Doom.
+- Xoph's Blood — now grants Avatar of Fire and non-fire damage taken as fire.
+- Zerphi's Serape — now Torment Jacket; Soul Eater + soul-based life regen trade-off.
+
+Note: a further batch of **Rebalanced** uniques (Adonia's Ego, Headhunter, Nebuloch, etc.) with numeric-only changes is in the news post — not itemized here.
+
 ## Open gaps
 
-Complete 0.5.x unique list: [poe2db unique indexes](https://poe2db.tw/us/Items) · 1.0 adds 40+ new / reworks 70+ — refresh after Dec 11, 2026.
+Complete 0.5.x unique list: [poe2db unique indexes](https://poe2db.tw/us/Items) · full per-item rework details: [GGG news post](https://pathofexile2.com/community/post/683).
